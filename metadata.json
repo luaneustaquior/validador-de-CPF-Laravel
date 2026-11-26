@@ -1,0 +1,6 @@
+{
+  "name": "Validador de CPF & Guia Laravel",
+  "description": "Validador e gerador de CPF em tempo real, visualização passo a passo do algoritmo Módulo 11 da Receita Federal e código completo para PHP/Laravel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
